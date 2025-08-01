@@ -1,5 +1,22 @@
 
 
+// Documentation Section 
+
+/*
+File Name : Lab 10
+Author : Hamza Alsayed Almradny
+Version : V.1
+Purpose : Accept two integers and check whether they are equal or not. 
+Date : 17/7/2025
+*/
+
+
+
+
+
+
+
+
 #include <iostream>
 using namespace std;
 
